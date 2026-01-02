@@ -2,6 +2,7 @@ import React from "react";
 import SimpleForm from "../components/SimpleForm/SimpleForm";
 import FormData from "../components/FormData/FormData";
 import ControlledField from "../components/ControlledField/ControlledField";
+import UnControlledField from "../components/UnControlledField/UnControlledField";
 
 const Root = () => {
   return (
@@ -9,7 +10,8 @@ const Root = () => {
       <h1 className="text-2xl font-bold my-6 underline">Explore React Form</h1>
       {/* <SimpleForm /> */}
       {/* <FormData /> */}
-      <ControlledField />
+      {/* <ControlledField /> */}
+      <UnControlledField />
     </div>
   );
 };
