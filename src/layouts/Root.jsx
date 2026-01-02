@@ -1,11 +1,13 @@
 import React from "react";
 import SimpleForm from "../components/SimpleForm/SimpleForm";
+import FormData from "../components/FormData/FormData";
 
 const Root = () => {
   return (
     <div className="w-11/12 mx-auto px-4">
       <h1 className="text-2xl font-bold my-6 underline">Explore React Form</h1>
-      <SimpleForm />
+      {/* <SimpleForm /> */}
+      <FormData />
     </div>
   );
 };
