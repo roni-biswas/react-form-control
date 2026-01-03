@@ -3,6 +3,7 @@ import SimpleForm from "../components/SimpleForm/SimpleForm";
 import FormData from "../components/FormData/FormData";
 import ControlledField from "../components/ControlledField/ControlledField";
 import UnControlledField from "../components/UnControlledField/UnControlledField";
+import ControlledHooksFiled from "../components/ControlledHooksFiled/ControlledHooksFiled";
 
 const Root = () => {
   return (
@@ -11,7 +12,8 @@ const Root = () => {
       {/* <SimpleForm /> */}
       {/* <FormData /> */}
       {/* <ControlledField /> */}
-      <UnControlledField />
+      {/* <UnControlledField /> */}
+      <ControlledHooksFiled />
     </div>
   );
 };
